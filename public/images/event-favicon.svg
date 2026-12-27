@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>The Next Chapter</title>
+  <rect width="64" height="64" rx="12" fill="#35233f"/>
+  <path d="M32 14 56 25 32 36 8 25Z" fill="#faf5ec"/>
+  <path d="M19 31v10c0 4 6 7 13 7s13-3 13-7V31l-13 6Z" fill="#f07868"/>
+  <path d="M52 27v14" stroke="#f3d77b" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="52" cy="44" r="3.5" fill="#f3d77b"/>
+</svg>

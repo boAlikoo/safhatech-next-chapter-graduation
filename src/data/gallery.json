@@ -1,0 +1,62 @@
+[
+  {
+    "id": "confetti-throw",
+    "src": "/images/confetti-throw.webp",
+    "alt": {
+      "en": "Three graduates throwing pink confetti into the air",
+      "ar": "ثلاث خرّيجات يرمين قصاصات وردية في الهواء"
+    },
+    "caption": {
+      "en": "Confetti first, questions later",
+      "ar": "القصاصات أولاً، والأسئلة لاحقاً"
+    }
+  },
+  {
+    "id": "seated-trio",
+    "src": "/images/seated-trio.webp",
+    "alt": {
+      "en": "Three graduates posing together with their diplomas",
+      "ar": "ثلاث خرّيجات يتصوّرن معاً مع شهاداتهن"
+    },
+    "caption": {
+      "en": "The study group, retired",
+      "ar": "مجموعة الدراسة، بعد التقاعد"
+    }
+  },
+  {
+    "id": "diploma",
+    "src": "/images/diploma.webp",
+    "alt": {
+      "en": "A graduate holding out a rolled diploma tied with a red ribbon",
+      "ar": "خرّيجة تمدّ شهادة ملفوفة بشريط أحمر"
+    },
+    "caption": {
+      "en": "Signed, sealed, finally delivered",
+      "ar": "موقّعة ومختومة، ووصلت أخيراً"
+    }
+  },
+  {
+    "id": "three-graduates",
+    "src": "/images/three-graduates.webp",
+    "alt": {
+      "en": "Three graduates with arms around each other in a park",
+      "ar": "ثلاث خرّيجات متعانقات في حديقة"
+    },
+    "caption": {
+      "en": "Four years, same three friends",
+      "ar": "أربع سنوات، والصديقات الثلاث أنفسهن"
+    }
+  },
+  {
+    "id": "selfie",
+    "src": "/images/selfie.webp",
+    "alt": {
+      "en": "Two graduates smiling close to the camera",
+      "ar": "خرّيجتان تبتسمان قرب الكاميرا"
+    },
+    "caption": {
+      "en": "Proof we made it",
+      "ar": "الدليل على أننا نجحنا"
+    }
+  }
+]

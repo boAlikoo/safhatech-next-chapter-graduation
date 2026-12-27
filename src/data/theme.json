@@ -1,0 +1,16 @@
+{
+  "primary": "#35233f",
+  "secondary": "#d9cbe3",
+  "accent": "#f3d77b",
+  "coral": "#f07868",
+  "background": "#faf5ec",
+  "surface": "#f3eadb",
+  "text": "#35233f",
+  "border": "#e0d2d6",
+  "headingFont": "\"Fraunces\", Georgia, serif",
+  "bodyFont": "\"Instrument Sans\", system-ui, sans-serif",
+  "arabicFont": "\"Alexandria\", system-ui, sans-serif",
+  "contentWidth": "78rem",
+  "gutter": "clamp(1.1rem,4.5vw,4.5rem)",
+  "botanical": "/images/confetti.svg"
+}

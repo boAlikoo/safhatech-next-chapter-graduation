@@ -1,0 +1,75 @@
+{
+  "id": "lina-graduation",
+  "initials": {
+    "en": "LS",
+    "ar": "ل ص"
+  },
+  "logo": null,
+  "name": {
+    "en": "Lina Sabbagh",
+    "ar": "لينا صبّاغ"
+  },
+  "hosts": {
+    "en": "Lina & the Sabbagh family",
+    "ar": "لينا وعائلة صبّاغ"
+  },
+  "type": {
+    "en": "Graduation celebration",
+    "ar": "حفل تخرّج"
+  },
+  "heading": {
+    "en": "The next chapter",
+    "ar": "الفصل التالي"
+  },
+  "message": {
+    "en": "One chapter ends. The celebration begins. After four years of late nights, deadlines and far too much coffee, I’m officially graduating, and I’d love to celebrate it with the people who cheered me on.",
+    "ar": "فصلٌ ينتهي، والاحتفال يبدأ. بعد أربع سنوات من السهر والمواعيد النهائية والكثير من القهوة، أتخرّج رسمياً، ويسعدني أن أحتفل بذلك مع من شجّعوني طوال الطريق."
+  },
+  "cta": {
+    "en": "RSVP to celebrate",
+    "ar": "أكّد حضورك للاحتفال"
+  },
+  "localDateTime": "2027-07-10T19:00",
+  "timezone": "Asia/Beirut",
+  "pastMessage": {
+    "en": "The party has started. See you on the rooftop!",
+    "ar": "بدأت الحفلة. نراكم على السطح!"
+  },
+  "celebrationTitle": {
+    "en": "How the night unfolds",
+    "ar": "كيف ستمضي الأمسية"
+  },
+  "celebrationIntro": {
+    "en": "Sunset drinks, a quick toast to everyone who got me here, dinner on the terrace and then the dance floor. No speech longer than two minutes, promise.",
+    "ar": "مشروبات عند الغروب، ونخبٌ سريع لكل من أوصلني إلى هنا، ثم عشاء على التراس وبعده حلبة الرقص. ولن تتجاوز أي كلمة دقيقتين، وعد."
+  },
+  "rsvpIntro": {
+    "en": "Let me know if you can make it so we can save you a seat, and a slice of cake.",
+    "ar": "أخبروني إن كنتم ستحضرون لنحجز لكم مقعداً، وقطعة من الكعكة."
+  },
+  "closing": {
+    "en": "Can’t wait to celebrate with you,",
+    "ar": "بانتظار الاحتفال معكم،"
+  },
+  "personalPhoto": {
+    "src": "/images/graduate.webp",
+    "alt": {
+      "en": "A fictional graduate in cap and gown cheering with her diploma",
+      "ar": "خرّيجة خيالية بالقبعة والثوب تحتفل بشهادتها"
+    }
+  },
+  "heroFallback": {
+    "src": "/images/confetti-friends.webp",
+    "alt": {
+      "en": "Three graduates laughing under falling confetti",
+      "ar": "ثلاث خرّيجات يضحكن تحت قصاصات الورق الملوّنة"
+    }
+  },
+  "celebrationPhoto": {
+    "src": "/images/park-walk.webp",
+    "alt": {
+      "en": "Three graduates in gowns walking and laughing along a leafy path",
+      "ar": "ثلاث خرّيجات بالأثواب يمشين ويضحكن على طريق تظلّله الأشجار"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "sunset-welcome",
+    "time": "19:00",
+    "title": {
+      "en": "Sunset welcome",
+      "ar": "استقبال عند الغروب"
+    },
+    "description": {
+      "en": "Drinks on the terrace as the sun goes down",
+      "ar": "مشروبات على التراس مع مغيب الشمس"
+    },
+    "order": 1,
+    "visible": true
+  },
+  {
+    "id": "toast",
+    "time": "19:45",
+    "title": {
+      "en": "A toast and the cap toss",
+      "ar": "نخبٌ ورمي القبّعات"
+    },
+    "description": {
+      "en": "Two minutes of thank-yous, then the caps fly",
+      "ar": "دقيقتان من الشكر، ثم تطير القبّعات"
+    },
+    "order": 2,
+    "visible": true
+  },
+  {
+    "id": "dinner",
+    "time": "20:30",
+    "title": {
+      "en": "Dinner on the terrace",
+      "ar": "العشاء على التراس"
+    },
+    "description": {
+      "en": "Long tables, Lebanese mezze and a very big cake",
+      "ar": "طاولات طويلة ومازة لبنانية وكعكة كبيرة جداً"
+    },
+    "icon": "dinner",
+    "order": 3,
+    "visible": true
+  },
+  {
+    "id": "dancing",
+    "time": null,
+    "title": {
+      "en": "Music & dancing",
+      "ar": "الموسيقى والرقص"
+    },
+    "description": {
+      "en": "Until the string lights go out",
+      "ar": "حتى تنطفئ الأضواء"
+    },
+    "icon": "music",
+    "order": 4,
+    "visible": true
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "defaultLanguage": "en",
+  "demo": true,
+  "whatsapp": "",
+  "maxGuests": 3,
+  "rsvpDeadline": "2027-06-30T23:59",
+  "sections": {
+    "countdown": true,
+    "celebration": true,
+    "venue": true,
+    "guestInfo": true,
+    "gallery": true,
+    "rsvp": true
+  }
+}

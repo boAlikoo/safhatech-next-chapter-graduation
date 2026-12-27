@@ -1,0 +1,34 @@
+{
+  "heading": {
+    "en": "Meet me on the rooftop",
+    "ar": "نلتقي على السطح"
+  },
+  "name": {
+    "en": "The Lantern Rooftop",
+    "ar": "سطح الفوانيس"
+  },
+  "location": {
+    "en": "Batroun, Lebanon",
+    "ar": "البترون، لبنان"
+  },
+  "description": {
+    "en": "A fictional seaside rooftop with string lights, long wooden tables and a clear view of the sunset over the Mediterranean.",
+    "ar": "سطح خيالي على البحر، تزيّنه الأضواء المعلّقة والطاولات الخشبية الطويلة، مع إطلالة واضحة على غروب الشمس فوق المتوسط."
+  },
+  "image": {
+    "src": "/images/rooftop-terrace.webp",
+    "alt": {
+      "en": "An empty seaside rooftop terrace with string lights at sunset",
+      "ar": "تراس على سطح مطلّ على البحر مع أضواء معلّقة عند الغروب"
+    }
+  },
+  "mapsUrl": "",
+  "parking": {
+    "en": "Street parking behind the building, with drop-off at the main entrance.",
+    "ar": "مواقف على الشارع خلف المبنى، مع نقطة إنزال عند المدخل الرئيسي."
+  },
+  "accessibility": {
+    "en": "Lift access to the rooftop and step-free seating near the bar.",
+    "ar": "مصعد يصل إلى السطح، وجلسات من دون درجات قرب البار."
+  }
+}
